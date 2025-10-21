@@ -1,0 +1,15 @@
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\lab 12.csproj.AssemblyReference.cache
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\lab 12.csproj.SuggestedBindingRedirects.cache
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\App.g.cs
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\lab 12_MarkupCompile.cache
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\bin\Debug\lab 12.exe.config
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\bin\Debug\lab 12.exe
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\bin\Debug\lab 12.pdb
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\MainWindow.baml
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\MainWindow.g.cs
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\lab 12.g.resources
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\lab_12.Properties.Resources.resources
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\lab 12.csproj.GenerateResource.cache
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\lab 12.csproj.CoreCompileInputs.cache
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\lab 12.exe
+C:\Users\blast\OneDrive\Рабочий стол\lab 12\obj\Debug\lab 12.pdb

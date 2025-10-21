@@ -1,0 +1,80 @@
+﻿<Window x:Class="lab12.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Lab 12 - File Drag&amp;Drop"
+        Height="400" Width="600"
+        WindowStartupLocation="CenterScreen"
+        Background="White">
+
+    <Grid>
+        <!-- Фон градієнтом -->
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#e0f7fa" Offset="0"/>
+                <GradientStop Color="#ffffff" Offset="1"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Text="Лабораторна робота №12"
+                   FontSize="20" FontWeight="Bold"
+                   Foreground="#006064"
+                   HorizontalAlignment="Center"
+                   Margin="0,15,0,10"/>
+
+        <!-- Кнопка вибору файлу -->
+        <Button Content="Вибрати файл"
+                Grid.Row="1"
+                Width="150" Height="40"
+                Margin="0,0,0,10"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Top"
+                Background="#26a69a"
+                Foreground="White"
+                FontWeight="Bold"
+                BorderThickness="0"
+                Cursor="Hand"
+                Click="SelectFileButton_Click"/>
+
+        <!-- Контейнер для виводу файлів -->
+        <Border Grid.Row="2"
+                Margin="20"
+                CornerRadius="10"
+                BorderBrush="#26a69a"
+                BorderThickness="2"
+                Background="#f1f8e9"
+                Padding="10">
+            <StackPanel>
+                <!-- Вибраний файл -->
+                <TextBlock Name="SelectedFileTextBlock"
+                           FontSize="14"
+                           FontWeight="Bold"
+                           Foreground="#004d40"
+                           Margin="0,0,0,10"/>
+
+                <!-- Список перетягнутих файлів -->
+                <ListBox Name="FileListBox"
+                         AllowDrop="True"
+                         MinHeight="200"
+                         FontSize="13"
+                         Background="White"
+                         BorderBrush="#26a69a"
+                         BorderThickness="1"
+                         DragEnter="FileListBox_DragEnter"
+                         DragOver="FileListBox_DragOver"
+                         Drop="FileListBox_Drop"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
+
+
+
+
+
